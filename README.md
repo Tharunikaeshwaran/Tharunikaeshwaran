@@ -1,5 +1,5 @@
  
-My Information
+My Information:
 
 Name: Tharunika E.
 
